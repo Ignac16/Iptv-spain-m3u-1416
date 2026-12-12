@@ -1,6 +1,10 @@
 # ¡AVISO IMPORTANTE!
 ### Este repo ya no se va a ACTUALIZAR.
-Hemos creado una app que no se actualiza por medios de este repo y la podeis encontrar en https://www.github.com/Ignac16/tv-app
+Hemos creado una app que no se actualiza por medios de este repo y la podeis encontrar en https://www.github.com/Ignac16/voxel-tv
+
+Si necesitáis algún link en particular [CREA UN ISSUE](https://github.com/Ignac16/Iptv-spain-m3u-1416/issues) .
+
+
 ### ¡GRACIAS!
 
 
